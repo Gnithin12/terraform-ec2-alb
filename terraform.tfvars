@@ -1,5 +1,3 @@
-region = "ap-south-1"
-
 vpc_id = "vpc-098f7523e5ed0b8f6"
 
 subnet_ids = [
@@ -15,9 +13,9 @@ key_name      = "aws_devops"
 # safest option → use default SG of that VPC
 
 ec2_security_group_ids = [
-  "sg-DEFAULT-VPC-SG-ID"
+  "sg-011f166c8bfa9f4d8"
 ]
 
 alb_security_group_ids = [
-  "sg-DEFAULT-VPC-SG-ID"
+  "sg-011f166c8bfa9f4d8"
 ]
